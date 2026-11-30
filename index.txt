@@ -1,0 +1,19 @@
+# git configutation from local to remote
+git config --global user.name "random"
+git config --global user.email "random"
+
+#git initialization
+gi init.
+git remote add origin http:///
+
+#making branch
+git branch -M main
+
+#add changes
+git add filename
+
+#send message to github
+git commit-m "added index.txt"
+
+#push to main
+git push -u origin main
