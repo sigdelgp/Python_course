@@ -1,0 +1,4 @@
+a,b=10,30
+
+#addition operation
+print (a +b)

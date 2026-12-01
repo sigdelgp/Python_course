@@ -12,8 +12,23 @@ git branch -M main
 #add changes
 git add filename
 
+#check status
+git status
+
+
 #send message to github
 git commit-m "added index.txt"
 
 #push to main
 git push -u origin main
+
+
+#make branch and switch to that branch
+git checkout -b branch_name (-b branch)
+
+#after enter into branch first we pull the code from github
+
+#after enter into branch first we pull the code from github
+#git pull origin mian
+
+#before switching to branch first we hve to pull the latest code from the gitbuh
